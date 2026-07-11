@@ -1,70 +1,174 @@
-# Getting Started with Create React App
+# DevSphere – Modern Software Company Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive software company website built using **React.js**, **Bootstrap**, and **CSS**. This project was developed as part of my **JavaScript with ReactJS Internship** and demonstrates the implementation of a professional corporate website with a clean UI, responsive design, and reusable React components.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📌 Project Overview
 
-### `npm start`
+DevSphere is a single-page web application that represents a software development company. The website showcases company information, services, projects, testimonials, pricing plans, blogs, and contact details in a modern and responsive layout.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The project focuses on:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Responsive UI Design
+- Component-Based Architecture
+- Bootstrap Integration
+- Clean CSS Styling
+- Professional Landing Page Design
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Features
 
-### `npm run build`
+- Modern Hero Section
+- Responsive Navigation Bar
+- About Company Section
+- Services Section
+- Portfolio / Projects
+- Team Members
+- Client Testimonials
+- Pricing Plans
+- Blog Section
+- Contact Section
+- Fully Responsive Layout
+- Smooth Navigation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Bootstrap 5
+- React Bootstrap
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📂 Project Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+│
+├── components/
+│   ├── header.js
+│   ├── hero.js
+│   ├── about.js
+│   ├── services.js
+│   ├── works.js
+│   ├── teams.js
+│   ├── testimonials.js
+│   ├── pricing.js
+│   ├── blog.js
+│   ├── contact.js
+│   └── footer.js
+│
+├── assets/
+│
+├── App.js
+├── App.css
+└── index.js
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 💻 Installation
 
-## Learn More
+Clone the repository
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+git clone <repository-url>
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Navigate to the project
 
-### Code Splitting
+```bash
+cd project-folder
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Install dependencies
 
-### Analyzing the Bundle Size
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Run the project
 
-### Making a Progressive Web App
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Open your browser
 
-### Advanced Configuration
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 📱 Responsive Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The website is optimized for:
 
-### `npm run build` fails to minify
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 🎯 Learning Outcomes
+
+This project helped strengthen my understanding of:
+
+- React Components
+- Props
+- JSX
+- Bootstrap with React
+- Responsive Web Design
+- Component Reusability
+- CSS Styling
+- Project Structure
+- UI/UX Design Principles
+
+---
+
+## 📷 Screenshots
+
+You can add screenshots of:
+
+- Home Page
+- About Section
+- Services Section
+- Contact Section
+
+inside this section.
+
+---
+
+## 🔮 Future Improvements
+
+- Dark Mode
+- Backend Integration
+- Contact Form API
+- Authentication
+- Dynamic Portfolio
+- Animation using Framer Motion
+- Loading Animations
+
+---
+
+## 👨‍💻 Developer
+
+**Aayushman Khare**
+
+B.Tech Computer Science Engineering (Data Science)
+
+Java | React.js | JavaScript | HTML | CSS
+
+---
+
+## 📄 License
+
+This project is developed for educational and internship purposes.
